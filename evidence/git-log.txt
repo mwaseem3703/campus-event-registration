@@ -1,0 +1,4 @@
+04abed3 Add requirements register, backlog and event model
+99354c5 Implement registration service with validation and CLI
+50de77f Add pytest suite and GitHub Actions CI workflow
+68b2752 Introduce supplied capacity defect to verify tests and CI

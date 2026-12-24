@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/hatch/workspace/campus-event-registration/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hatch/workspace/campus-event-registration
+configfile: pyproject.toml
+plugins: cov-7.1.0
+collecting ... collected 1 item
+
+tests/test_registration.py::test_exactly_at_capacity_boundary PASSED     [100%]
+
+============================== 1 passed in 0.03s ===============================

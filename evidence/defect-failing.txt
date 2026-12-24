@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/hatch/workspace/campus-event-registration/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hatch/workspace/campus-event-registration
+configfile: pyproject.toml
+plugins: cov-7.1.0
+collecting ... collected 1 item
+
+tests/test_registration.py::test_exactly_at_capacity_boundary FAILED     [100%]
+
+=================================== FAILURES ===================================
+______________________ test_exactly_at_capacity_boundary _______________________
+
+service = <campus_events.services.RegistrationService object at 0x76eecb2cab10>
+
+    def test_exactly_at_capacity_boundary(service):
+        """The capacity-th student succeeds; the next one must fail.
+    
+        This is the test that exposes the supplied defect: if the capacity
+        check uses ``>`` instead of ``>=``, the third registration below is
+        wrongly accepted when registrations already equal capacity.
+        """
+        event = service.add_event("Workshop", 2)
+        service.register_student(event.event_id, "Student One")
+        service.register_student(event.event_id, "Student Two")  # now exactly full
+        assert event.is_full
+>       with pytest.raises(ValueError, match="full"):
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_registration.py:89: Failed
+=========================== short test summary info ============================
+FAILED tests/test_registration.py::test_exactly_at_capacity_boundary - Failed...
+============================== 1 failed in 0.05s ===============================

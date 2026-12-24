@@ -1,0 +1,72 @@
+
+Campus Event Registration
+1. Add event (administrator)
+2. List events
+3. Register for an event
+4. Cancel a registration
+5. Exit
+
+Choose an option (1-5): [1] Python Workshop - 0/30 registered (30 seat(s) left)
+[2] Career Fair - 0/100 registered (100 seat(s) left)
+
+Campus Event Registration
+1. Add event (administrator)
+2. List events
+3. Register for an event
+4. Cancel a registration
+5. Exit
+
+Choose an option (1-5): Event title: Capacity: Event added with ID 3: Hackathon
+
+Campus Event Registration
+1. Add event (administrator)
+2. List events
+3. Register for an event
+4. Cancel a registration
+5. Exit
+
+Choose an option (1-5): [1] Python Workshop - 0/30 registered (30 seat(s) left)
+[2] Career Fair - 0/100 registered (100 seat(s) left)
+[3] Hackathon - 0/2 registered (2 seat(s) left)
+Event ID: Student name: Registered for 'Hackathon'. 1 seat(s) left.
+
+Campus Event Registration
+1. Add event (administrator)
+2. List events
+3. Register for an event
+4. Cancel a registration
+5. Exit
+
+Choose an option (1-5): [1] Python Workshop - 0/30 registered (30 seat(s) left)
+[2] Career Fair - 0/100 registered (100 seat(s) left)
+[3] Hackathon - 1/2 registered (1 seat(s) left)
+Event ID: Student name: Error: Ali is already registered for this event.
+
+Campus Event Registration
+1. Add event (administrator)
+2. List events
+3. Register for an event
+4. Cancel a registration
+5. Exit
+
+Choose an option (1-5): [1] Python Workshop - 0/30 registered (30 seat(s) left)
+[2] Career Fair - 0/100 registered (100 seat(s) left)
+[3] Hackathon - 1/2 registered (1 seat(s) left)
+
+Campus Event Registration
+1. Add event (administrator)
+2. List events
+3. Register for an event
+4. Cancel a registration
+5. Exit
+
+Choose an option (1-5): Event ID: Student name: Registration cancelled for 'Hackathon'.
+
+Campus Event Registration
+1. Add event (administrator)
+2. List events
+3. Register for an event
+4. Cancel a registration
+5. Exit
+
+Choose an option (1-5): Goodbye.
