@@ -92,7 +92,7 @@ class RegistrationService:
         if any(existing.casefold() == name.casefold()
                for existing in event.registrations):
             raise ValueError(f"{name} is already registered for this event.")
-        if len(event.registrations) >= event.capacity:
+        if len(event.registrations) > event.capacity:
             raise ValueError("This event is full; no seats are left.")
         event.registrations.append(name)
         return event
